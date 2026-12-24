@@ -1,0 +1,50 @@
+[project]
+name = "paragony-pipeline"
+version = "2.0.0"
+description = "Wieloplatformowa aplikacja Flet (Windows + Android) do ekstrakcji, walidacji i analizy paragonów w modelu BYOK."
+readme = "README.md"
+requires-python = ">=3.10"
+# Zależności główne — wyłącznie czysty Python lub pakiety z kołami mobilnymi na pypi.flet.dev (kompatybilne z `flet build apk`).
+dependencies = [
+    "flet>=1.1.0",
+    "flet-charts>=1.1.0",
+    "pydantic>=2.7.0",
+    "google-genai>=1.0.0",
+    "httpx>=0.27.0",
+    "openpyxl>=3.1.0",
+    "Pillow>=10.0.0",
+    "pypdf>=4.0.0",
+]
+
+[project.optional-dependencies]
+# Opcjonalne ciężkie pakiety wyłącznie dla lokalnego trybu CLI (niewłączane do builda Android APK)
+cli = [
+    "matplotlib>=3.9.0",
+    "python-dotenv>=1.0.1",
+    "pymupdf>=1.24.0",
+]
+dev = [
+    "pytest>=8.0.0",
+    "flet[all]>=1.1.0",
+]
+
+[tool.flet]
+org = "pl.paragony"
+product = "Paragony Pipeline"
+company = "Paragony Pipeline"
+copyright = "Copyright (C) 2026"
+description = "Skaner i analiza paragonów (BYOK: Gemini, OpenAI/OpenRouter/Ollama, Claude)"
+
+[tool.flet.app]
+# Pakuje WYŁĄCZNIE katalog src/ (pliki .env, paragony/, cache/, output/, tests/ nigdy nie trafią do .exe ani .apk).
+path = "src"
+
+[tool.flet.android]
+split_per_abi = true
+
+[tool.flet.windows]
+product_name = "Paragony Pipeline"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "src"]

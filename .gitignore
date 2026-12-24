@@ -1,0 +1,36 @@
+# === PRYWATNE DANE I PARAGONY ===
+paragony/
+cache/
+output/
+*.csv
+*.xlsx
+raport_*.md
+last_session.json
+
+# === SEKRETY I KONFIGURACJA ===
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+!.env.example
+
+# === ŚRODOWISKO PYTHON I BUILDY ===
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+*.apk
+*.aab
+*.exe
+*.zip
+
+# === IDE / SYSTEM ===
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
