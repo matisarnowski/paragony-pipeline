@@ -78,6 +78,17 @@ paragony-pipeline/
 
 ---
 
+## Pobieranie
+
+Gotowe paczki instalacyjne znajdziesz w zakładce **[Releases](https://github.com/matisarnowski/paragony-pipeline/releases)** (najnowsza wersja: `v1.0.0`).
+
+- **Windows (64-bit):** pobierz `Paragony-Pipeline-Windows.zip`, rozpakuj archiwum do wybranego folderu i uruchom `paragony-pipeline.exe` (nie wymaga instalacji Pythona).
+- **Android (`arm64-v8a`):** pobierz `paragony-pipeline-arm64-v8a.apk` na telefon i zainstaluj plik `.apk` (przy pierwszym uruchomieniu zezwól na instalację aplikacji z tego źródła).
+
+> Po pierwszym uruchomieniu otwórz zakładkę **Ustawienia**, wybierz dostawcę AI (Gemini, OpenAI, OpenRouter, Claude lub lokalna Ollama), wprowadź swój klucz API i kliknij **Testuj połączenie**.
+
+---
+
 ## Szybki start
 
 ### 1. Instalacja lokalna i uruchomienie GUI
